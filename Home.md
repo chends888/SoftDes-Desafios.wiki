@@ -20,3 +20,7 @@ Para criar o database:
 * Abra seu navegador e acesse **_localhost_**
 * Um popup aparecerá, faça login com  o usuário e senha (seu usuário por padrão)
 * O resto da interface é bastante intuitiva ao uso!
+
+
+### Ajuda, sugestões e feedback
+Contato com: LCHENDS@GMAIL.COM
