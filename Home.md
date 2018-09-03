@@ -9,6 +9,7 @@ Bem vindo ao repositório do programa de suporte à matéria Design de Software.
 Para criar o database:
 * Abra o **_Anaconda Prompt_** (ou terminal, no Linux)
 * Clone o repositório do projeto para o seu diretório de escolha, utilizando:
+
 `git clone https://github.com/chends888/SoftDes-Desafios.git`
 * Navegue até o diretório do projeto
 * Execute o comando `sqlite3 quiz.db`
