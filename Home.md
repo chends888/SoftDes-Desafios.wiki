@@ -12,3 +12,40 @@ Bem vindo ao repositório do programa de suporte à matéria Design de Software.
 * Navegue até o diretório do projeto
 * Execute o comando: `python softdes.py`
 * Abra seu navegador e acesse **_localhost_**
+
+### Funcionalidades
+Este programa serve como canal de comunicação entre alunos e professoes de Design de Software em relação aos desfios da disciplina. Os alunos enviam os desafios e os professores os recebem integralmente na plataforma.
+
+### Onde obter ajuda
+Em caso de dúvidas, entrar em contato com: LCHENDS@GMAIL.COM
+
+## Para professores
+### Instalação
+#### Ambiente
+* Windows: Insalar Anaconda Cloud (para execução de programas Python)
+* Linux: Nada adicional
+
+#### Executando o progama
+* Abra o **_Anaconda Prompt_**
+* Navegue até o diretório do projeto
+* Execute o comando: `python softdes.py`
+* Abra seu navegador e acesse **_localhost_**
+
+#### Criar usuários
+Professores e alunos possuem usuários, para criar um, siga os passos:
+* Edite o arquivo `users.csv` de acordo com o modelo:
+
+`usuario1,senha1`
+
+`usuario2,senha2`
+
+* Abra o **_Anaconda Prompt_**
+* Navegue até o diretório do projeto
+* Execute o comando `python3 adduser.py`
+Pronto! Usuários adicionados!
+
+### Funcionalidades
+Este programa serve como canal de comunicação entre alunos e professoes de Design de Software em relação aos desfios da disciplina. Os alunos enviam os desafios e os professores os recebem integralmente na plataforma.
+
+### Onde obter ajuda
+Em caso de dúvidas, entrar em contato com: LCHENDS@GMAIL.COM
