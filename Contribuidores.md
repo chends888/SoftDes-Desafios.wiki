@@ -1,0 +1,1 @@
+Está pensando em contribuir? Chegou ao lugar certo! O processo de instalação é o mesmo (descrito na Home). Sinta-se à vontade para discutir novas funcionalidades, bugs e outras coisas na página de [*_Página de issues_*](https://github.com/raulikeda/SoftDes-Desafios/issues)
