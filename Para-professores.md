@@ -23,4 +23,5 @@ Professores também estão habilitados a adicionar desafios para os alunos:
 * Navegue até o diretório do projeto
 * Execute: `sqlite3 quiz.db` para acessar o database
 * Execute: `Insert into QUIZ(numb, release, expire, problem, tests, results, diagnosis) values (1, '2018-08-01','2018-12-31 23:59:59','Exemplo de problema','[[1],[2],[3]]','[0, 0, 0]','["a","b","c"]');` com os valores escolhidos
+
 Pronto! Desafio adicionado
