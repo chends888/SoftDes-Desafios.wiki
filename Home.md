@@ -18,3 +18,5 @@ Para criar o database:
 * Navegue até o diretório do projeto
 * Execute o comando: `python softdes.py`
 * Abra seu navegador e acesse **_localhost_**
+* Um popup aparecerá, faça login com  o usuário e senha (seu usuário por padrão)
+* O resto da interface é bastante intuitiva ao uso!
